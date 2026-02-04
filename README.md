@@ -13,7 +13,7 @@ Direct connection to a PostgreSQL database containing five main tables:
 - reviews – text reviews  
 
 ### 🧩 Data Model
-https://images/data_model.png
+![Diagram](./images/data_model.png)
 
 ### ❓ Business Questions to Answer
 1. Books published after January 1, 2000
